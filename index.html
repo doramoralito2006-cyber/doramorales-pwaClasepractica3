@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Menú</title>
+        <meta charset="UTF-8" />
+        <style type="text/css">
+            * {
+                box-sizing: border-box;
+                margin: 0;
+                padding: 0;
+            }
+            html, body {
+                height: 100%;
+            }
+            body {
+                display: flex;
+                flex-direction: column;
+                font-family: Arial, sans-serif;
+                background-color: #eefcfa;
+                color: #434149;
+            }
+            header {
+                background-color: #917b25;
+                color: rgb(255, 255, 255);
+                padding: 15px;
+                text-align: center;
+            }
+            header h1 {
+                font-size: 28px;
+                margin-bottom: 5px;
+            }
+            nav {
+                background-color: #beb426;
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                padding: 10px 0;
+            }
+            nav a {
+                color: rgb(255, 255, 255);
+                padding: 10px 15px;
+                margin: 5px;
+                text-decoration: none;
+                background-color: #817a1a;
+                border-radius: 5px;
+                transition: background-color 0.3s ease;
+            }
+            nav a:hover {
+                background-color: #adb145;
+            }
+            nav a:active {
+                background-color: #767a13;
+            }
+            main {
+                flex: 1;
+                padding: 20px;
+            }
+            main h2 {
+                color: #919125;
+                margin-bottom: 10px;
+            }
+            footer {
+                background-color: #918625;
+                color: rgb(255, 255, 255);
+                text-align: center;
+                padding: 12px;
+            }
+            @media (max-width: 768px) {
+                nav {
+                    flex-direction: column;
+                    align-items: center;
+                }
+
+                nav a {
+                    width: 90%;
+                    text-align: center;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <h1>Menú de enlaces</h1>
+            <p>Estudiante: Dora Abigail Morales</p>
+        </header>
+        <nav>
+            <a href="ejercicio01/index.php">Ejercicio 01</a>
+        </nav>
+        <main>
+            <h2>Ejercicios de la clase práctica 3</h2>
+            <p>Haz clic en el enlace del menú superior para ver el contenido del ejercicio.</p>
+        </main>
+        <footer>
+            <p>&copy; 2025 Dora Abigail Morales — Todos los derechos reservados</p>
+        </footer>
+    </body>
+</html>
